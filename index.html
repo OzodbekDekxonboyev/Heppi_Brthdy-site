@@ -27,6 +27,12 @@
     @media(min-width:761px){.hero-photo img{object-position:50% 30%}}
     @media(max-width:380px){.navlinks{gap:7px;padding:9px 8px}.nav a{font-size:7px}.hero-copy h1{font-size:76px}}
     
+  
+    /* Compact composition to match the supplied reference */
+    .hero{height:clamp(350px,43vw,500px);min-height:350px;max-height:500px}.hero-photo img{object-position:50% 28%}.hero-copy{top:47%;right:3.5%;width:min(44%,520px);padding:12px}.hero-copy h1{font-size:clamp(68px,8vw,108px);margin:12px 0 17px}.hero-copy .ornament{margin:15px auto}.celebration{height:88px;margin-top:4px}.gift-a{width:57px;height:49px}.gift-b{width:72px;height:59px}.cake{transform:scale(.85);transform-origin:bottom center}.letter-section{padding:30px 0 38px}.letter-section .section-head{display:none}.letter{grid-template-columns:minmax(150px,220px) 1fr;gap:24px;padding:24px 28px}.letter-photo{width:100%}.letter-photo img{aspect-ratio:.9}.letter-copy h3{font-size:clamp(32px,4vw,46px);margin-bottom:12px}.letter-copy p{font-size:clamp(12px,1.35vw,15px);line-height:1.65;margin-bottom:8px}.letter-copy .sign{font-size:28px;margin-top:10px}.section#estaliklar{padding:34px 0 28px}.section#estaliklar .section-head{margin-bottom:18px}.section#estaliklar .section-head h2{font-size:clamp(38px,5vw,52px);margin:4px 0}.section#estaliklar .section-head p{font-size:18px}.gallery-stage{position:relative;display:flex;align-items:center;gap:10px}.gallery{flex:1;justify-content:flex-start;gap:14px;padding:12px 6px 22px;scrollbar-width:none}.gallery::-webkit-scrollbar{display:none}.polaroid{flex:0 0 clamp(145px,19vw,215px);padding:8px 8px 13px}.polaroid figcaption{font-size:20px}.gallery-arrow{flex:0 0 36px;width:36px;height:36px;border-radius:50%;border:1px solid #b07d2d;background:#100e0b;color:#ebb44c;font-size:23px;cursor:pointer;transition:background .2s,transform .2s}.gallery-arrow:hover{background:#38250d;transform:scale(1.06)}.gallery-hint{margin-top:0}.video-memory{margin-top:22px}.section#tilak{padding:25px 0 30px}.section#tilak .section-head{margin-bottom:13px}.section#tilak .section-head h2{font-size:clamp(32px,4vw,44px);margin:3px 0}.section#tilak .section-head p{font-size:17px}.wish-grid{margin-top:15px;gap:10px}.wish-card{min-height:78px;padding:10px}.wish-card .wish-icon{font-size:20px;margin-bottom:4px}.wish-card strong{font-size:12px}.wish-card span:last-child{font-size:10px;margin-top:2px}.final{padding:36px 0 44px}.final .wish{font-size:clamp(44px,6vw,70px)}.comments-section{padding-top:48px}
+    @media(max-width:760px){.hero{height:clamp(490px,125vw,620px);min-height:490px;max-height:620px}.hero-photo img{object-position:50% 28%}.hero-copy{top:auto;bottom:2px;left:50%;right:auto;width:min(100%,480px);transform:translateX(-50%);padding:12px 14px}.hero-copy h1{font-size:clamp(74px,17vw,90px);margin:9px 0 13px}.hero-copy h2{font-size:17px}.hero-copy p{font-size:10px}.celebration{height:75px}.letter-section{padding:28px 0}.letter{grid-template-columns:minmax(110px,150px) 1fr;gap:13px;padding:16px}.letter-photo{width:100%;padding:6px 6px 18px}.letter-photo figcaption{font-size:17px;padding-top:5px}.letter-copy h3{font-size:30px;line-height:1.05}.letter-copy p{font-size:12px;line-height:1.5}.letter-copy .sign{font-size:24px}.section#estaliklar{padding:28px 0 20px}.gallery-stage{gap:5px}.gallery-arrow{flex-basis:30px;width:30px;height:30px;font-size:19px}.gallery{gap:12px}.polaroid{flex-basis:64vw;max-width:230px}.section#tilak{padding:20px 0 24px}.wish-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.wish-card{min-height:78px}.final{padding:36px 0}.comments-section{padding-top:42px}}
+    @media(max-width:430px){.letter{grid-template-columns:1fr;max-width:390px}.letter-photo{width:min(62%,190px);margin:0 auto}.letter-copy h3{font-size:34px}.letter-copy p{font-size:13px}.letter-section .wrap{width:calc(100% - 30px)}}
+    
   </style>
 </head>
 <body>
@@ -43,21 +49,21 @@
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Surat"><button class="lb-close" id="lbClose" aria-label="Yopish">×</button><button class="lb-btn lb-prev" id="lbPrev" aria-label="Oldingi surat">‹</button><img id="lbImage" alt="Do‘stlar xotirasi"><button class="lb-btn lb-next" id="lbNext" aria-label="Keyingi surat">›</button></div><footer>DO‘STLIK — ENG QIMMATLI SOVG‘A</footer>
   <script>
     const photos=[
-      {src:'memories/photo_2026-12-24_17-59-07.jpg',caption:'Aziz do?stimiz'},
-      {src:'memories/photo_2026-12-24_17-59-23.jpg',caption:'Birga o?tgan onlar'},
       {src:'memories/photo_2026-12-24_18-01-18.jpg',caption:'Uch do?st ? bir tarix'},
-      {src:'memories/photo_2026-12-24_18-01-22.jpg',caption:'Unutilmas lahza'},
-      {src:'memories/photo_2026-12-24_18-01-26.jpg',caption:'Do?stlar davrasida'},
+      {src:'memories/photo_2026-12-24_17-59-23.jpg',caption:'Do?stlik abadiy'},
+      {src:'memories/photo_2026-12-24_18-01-22.jpg',caption:'Yaxshi kunlar'},
+      {src:'memories/photo_2026-12-24_18-02-05.jpg',caption:'Birga har doim'},
+      {src:'memories/photo_2026-12-24_17-59-07.jpg',caption:'Aziz do?stimiz'},
+      {src:'memories/photo_2026-12-24_18-01-26.jpg',caption:'Samimiy lahza'},
       {src:'memories/photo_2026-12-24_18-01-30.jpg',caption:'Bir esdalik'},
-      {src:'memories/photo_2026-12-24_18-01-34.jpg',caption:'Yaxshi kunlar'},
-      {src:'memories/photo_2026-12-24_18-01-41.jpg',caption:'Kayfiyatli onlar'},
+      {src:'memories/photo_2026-12-24_18-01-34.jpg',caption:'Unutilmas onlar'},
+      {src:'memories/photo_2026-12-24_18-01-41.jpg',caption:'Do?stlar davrasida'},
       {src:'memories/photo_2026-12-24_18-01-45.jpg',caption:'Birga bo?lgan vaqt'},
-      {src:'memories/photo_2026-12-24_18-01-52.jpg',caption:'Samimiy xotira'},
+      {src:'memories/photo_2026-12-24_18-01-52.jpg',caption:'Yaxshi xotira'},
       {src:'memories/photo_2026-12-24_18-01-57.jpg',caption:'Shirin lahza'},
-      {src:'memories/photo_2026-12-24_18-02-01.jpg',caption:'Yana bir esdalik'},
-      {src:'memories/photo_2026-12-24_18-02-05.jpg',caption:'Do?stlik xotirasi'}
+      {src:'memories/photo_2026-12-24_18-02-01.jpg',caption:'Yana bir esdalik'}
     ];
-    const gallery=document.getElementById('gallery');let active=0;
+    const gallery=document.getElementById('gallery');let active=0;document.getElementById('galleryPrev').addEventListener('click',()=>gallery.scrollBy({left:-gallery.clientWidth*.8,behavior:'smooth'}));document.getElementById('galleryNext').addEventListener('click',()=>gallery.scrollBy({left:gallery.clientWidth*.8,behavior:'smooth'}));
     photos.forEach((photo,i)=>{const card=document.createElement('figure');card.className='polaroid';card.innerHTML=`<img src="${photo.src}" alt="${photo.caption}"><figcaption>${photo.caption}</figcaption>`;card.addEventListener('click',()=>showPhoto(i));gallery.append(card)});
     const hero=document.querySelector('.hero'),letter=document.getElementById('letter');
     function celebrate(){const colors=['#f3d995','#c49a4e','#fff0c3','#a77d35'];for(let i=0;i<52;i++){const piece=document.createElement('i');piece.className='confetti';piece.style.left=(Math.random()*100)+'vw';piece.style.background=colors[i%colors.length];piece.style.setProperty('--fall',(2.8+Math.random()*2.5)+'s');piece.style.setProperty('--turn',(Math.random()*180)+'deg');piece.style.setProperty('--drift',((Math.random()-.5)*180)+'px');document.body.append(piece);setTimeout(()=>piece.remove(),5600)}}
