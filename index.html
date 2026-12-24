@@ -36,6 +36,22 @@
     .hero-photo:before{display:none}
     .hero-photo img{display:block;width:100%;height:100%;aspect-ratio:auto;object-fit:contain;object-position:center;filter:none;box-shadow:none}
     
+  
+    /* Main screen: friends photo with birthday greeting */
+    .hero{height:clamp(520px,72vw,820px);min-height:520px;max-height:820px;padding:0;background:#080705}
+    .hero:after{display:block}
+    .nav{display:block!important;z-index:5}
+    .hero-grid{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:2}
+    .hero-photo{position:absolute;left:0;top:0;bottom:0;width:64%;height:100%;max-width:none;margin:0}
+    .hero-photo:before{display:block;inset:0;border:0;opacity:1;background:linear-gradient(90deg,transparent 58%,#100e0b 100%),linear-gradient(0deg,#100e0b 0,transparent 24%);z-index:1}
+    .hero-photo img{width:100%;height:100%;aspect-ratio:auto;object-fit:cover;object-position:50% 28%;filter:saturate(.86) contrast(1.04);box-shadow:none}
+    .hero-copy{display:block!important;position:absolute;z-index:3;top:48%;right:3.5%;left:auto;bottom:auto;transform:translateY(-50%);width:42%;padding:10px;text-align:center}
+    .hero-copy h1{font-size:clamp(72px,9vw,118px);margin:18px 0 21px}
+    .hero-copy h2{font-size:clamp(16px,1.9vw,24px)}
+    .hero-copy p{font-size:11px}.hero-copy .ornament{margin:17px auto}.celebration{height:100px;margin-top:8px}
+    .photo-label{display:none!important}
+    @media(max-width:760px){.hero{height:clamp(670px,150vw,830px);min-height:670px;max-height:830px}.nav{padding:13px 0}.hero-photo{top:0;left:0;right:0;bottom:auto;width:100%;height:48%}.hero-photo:before{background:linear-gradient(0deg,#100e0b 0,transparent 50%),linear-gradient(90deg,rgba(5,4,3,.05),rgba(5,4,3,.14))}.hero-photo img{object-position:50% 25%}.hero-copy{top:auto;left:50%;right:auto;bottom:4px;transform:translateX(-50%);width:min(100%,500px);padding:14px 16px}.hero-copy h1{font-size:clamp(76px,18vw,92px);margin:11px 0 14px}.hero-copy h2{font-size:17px}.hero-copy p{font-size:10px}.hero-copy .ornament{margin:12px auto}.envelope{width:88px;height:56px;margin-bottom:10px}.celebration{height:78px;margin-top:5px}}
+    
   </style>
 </head>
 <body>
